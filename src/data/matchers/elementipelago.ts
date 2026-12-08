@@ -1,6 +1,6 @@
 import { IconMatcher } from '../../types/icon-types.js'
 
-export const ::Icons: IconMatcher[] = [
+export const elementipelagoIcons: IconMatcher[] = [
   { pattern: [/Element.*/], emoji: ':test_tube:' },
   { pattern: [/Intermediate.*/], emoji: ':gem:' },
   { pattern: ['TODO'], emoji: '' },
